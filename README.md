@@ -1,5 +1,20 @@
-# 💫 About Me:
-I'm currently working in Cognizant as Senior Systems Engineer.<br>I'm currently trying to explore, learn and adopt new technologies.<br>I'm currently looking for new opportunity as an data analyst/engineer.<br> 
+# 👋 About Me 💫
+
+🚀 **Data Analytics–Focused IT Professional | Open to Opportunities**
+
+I am an enthusiastic and results-oriented IT professional with hands-on experience in **data analytics, data processing, and business intelligence**. I specialize in extracting, transforming, and analyzing data to deliver actionable insights that support strategic decision-making.
+
+🛠️ **Technical Skill Set**
+- **Programming:** Python (Pandas, NumPy), SQL  
+- **Data Analysis:** Exploratory Data Analysis (EDA), Data Cleaning, Data Validation  
+- **Visualization:** Power BI, Excel (Advanced), dashboards & reporting  
+- **Databases:** Relational databases, query optimization  
+- **Core Strengths:** Analytical thinking, problem-solving, adaptability  
+
+📈 I am driven by continuous learning and enjoy working in data-centric environments where accuracy, performance, and insight generation matter.
+
+🎯 **Actively seeking Data Analyst / Data Engineering opportunities** to apply my skills, create business impact, and grow in a high-performance team.
+
 
 
 ## 🌐 Socials:
